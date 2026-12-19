@@ -18,3 +18,6 @@ ipch/
 # OS files
 desktop.ini
 Thumbs.db
+
+# Database backups
+*.bak
